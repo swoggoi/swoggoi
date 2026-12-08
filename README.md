@@ -95,7 +95,11 @@ The project is currently in development.
 ### 📝 [todo_list](https://github.com/swoggoi/todo_list)
  
 Todo-list backend on Go, following the same clean architecture (`cmd` / `internal` / `migrations`), containerized with Docker Compose and a Makefile for repeatable builds. 
- 
+
+### 🔗 [url-shorter](https://github.com/swoggoi/URL-shorter)
+
+Url-shorter only backend. On Go, following the 3 layers architecture, containerized with Docker Compose
+
 ---
  
 ## Currently learning
